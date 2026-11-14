@@ -113,7 +113,7 @@ quint run --invariant=no_double_signing --max-samples=100000 validator_ops.qnt
 
 ## Infrastructure
 
-- **Node:** zaphod (192.168.6.56)
+- **Node:** a single homelab Kubernetes node
 - **Orchestration:** Kubernetes with Recreate deployment strategy
 - **Images:** Built via CI, pushed to GHCR, pulled and tagged on node
 - **Specification Language:** [Quint](https://github.com/informalsystems/quint) by Informal Systems

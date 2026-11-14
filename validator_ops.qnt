@@ -6,7 +6,7 @@
 // two instances of the same validator running simultaneously (double-signing).
 //
 // Chains: regen, althea, gravity
-// Node: zaphod (192.168.6.56)
+// Node: a single homelab Kubernetes node
 // Orchestration: k8s deployments with Recreate strategy
 // =============================================================================
 
